@@ -14,7 +14,7 @@ class ForestEnvCfg:
         # potentially some of these can be input from the RL agent for the robot and
         # some of them can be used to control various entities in the environment
         # e.g. motion of obstacles, etc.
-        env_spacing = 5.0  # not used with heightfields/trimeshes
+        env_spacing = 15.0  # not used with heightfields/trimeshes
 
         num_physics_steps_per_env_step_mean = 10  # number of steps between camera renders mean
         num_physics_steps_per_env_step_std = 0  # number of steps between camera renders std
@@ -31,10 +31,10 @@ class ForestEnvCfg:
         write_to_sim_at_every_timestep = False  # write to sim at every timestep
 
         use_warp = True
-        lower_bound_min = [-5.0, -5.0, -1.0]  # lower bound for the environment space
-        lower_bound_max = [-5.0, -5.0, -1.0]  # lower bound for the environment space
-        upper_bound_min = [5.0, 5.0, 3.0]  # upper bound for the environment space
-        upper_bound_max = [5.0, 5.0, 3.0]  # upper bound for the environment space
+        lower_bound_min = [-15.0, -15.0, -1.0]  # lower bound for the environment space
+        lower_bound_max = [-15.0, -15.0, -1.0]  # lower bound for the environment space
+        upper_bound_min = [15.0, 15.0, 3.0]  # upper bound for the environment space
+        upper_bound_max = [15.0, 15.0, 3.0]  # upper bound for the environment space
 
     class env_config:
         include_asset_type = {

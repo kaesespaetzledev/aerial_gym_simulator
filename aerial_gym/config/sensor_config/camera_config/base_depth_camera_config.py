@@ -13,8 +13,8 @@ class BaseDepthCameraConfig(BaseSensorConfig):
     # camera params VFOV is calcuated from the aspect ratio and HFOV
     # VFOV = 2 * atan(tan(HFOV/2) / aspect_ratio)
 
-    height = 240
-    width = 320
+    height = 180
+    width = 240
     horizontal_fov_deg = 91.0
     max_range = 20.0
     min_range = 0.2
